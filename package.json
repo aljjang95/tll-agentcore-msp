@@ -1,0 +1,21 @@
+{
+  "name": "tll-agentcore-msp",
+  "version": "1.0.0",
+  "description": "Multi-tenant Amazon Bedrock & Amazon Bedrock AgentCore FinOps broker for SMB outcomes in AWS Seoul (ap-northeast-2)",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/bedrock_agentcore_finops_broker.ts",
+  "scripts": {
+    "start": "tsx src/bedrock_agentcore_finops_broker.ts",
+    "test:finops": "tsx src/bedrock_agentcore_finops_broker.ts --self-test"
+  },
+  "dependencies": {
+    "@aws-sdk/client-bedrock-agent-runtime": "^3.705.0",
+    "@aws-sdk/client-bedrock-runtime": "^3.705.0",
+    "@aws-sdk/credential-providers": "^3.705.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
