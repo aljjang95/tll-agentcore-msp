@@ -7,7 +7,8 @@
   "main": "src/bedrock_agentcore_finops_broker.ts",
   "scripts": {
     "start": "tsx src/bedrock_agentcore_finops_broker.ts",
-    "test:finops": "tsx src/bedrock_agentcore_finops_broker.ts --self-test"
+    "test:finops": "tsx src/bedrock_agentcore_finops_broker.ts --self-test",
+    "test": "node --test test/*.test.mjs"
   },
   "dependencies": {
     "@aws-sdk/client-bedrock-agent-runtime": "^3.705.0",
